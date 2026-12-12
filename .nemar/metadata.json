@@ -1,0 +1,129 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Nwokeabia, Chinwendu": {
+      "orcid": "0000-0001-5899-4878",
+      "affiliations": [
+        {
+          "name": "University of Michigan"
+        }
+      ]
+    },
+    "Lee, Olivia": {
+      "orcid": "0009-0000-4318-9489",
+      "affiliations": [
+        {
+          "name": "University of Michigan"
+        }
+      ]
+    },
+    "Wallace, Dylan": {
+      "orcid": "0000-0003-2770-3614",
+      "affiliations": [
+        {
+          "name": "University of Michigan"
+        }
+      ]
+    },
+    "Vaskov, Alex": {
+      "orcid": "0000-0002-2336-9877",
+      "affiliations": [
+        {
+          "name": "University of Michigan Medical School"
+        }
+      ]
+    },
+    "Vu, Philip": {},
+    "Davis, Alicia": {},
+    "Kelly, Brian": {
+      "orcid": "0009-0003-6102-9448",
+      "affiliations": [
+        {
+          "name": "University of Michigan Medical School"
+        }
+      ]
+    },
+    "Cederna, Paul": {},
+    "Chestek, Cynthia": {
+      "orcid": "0000-0002-9671-7051",
+      "affiliations": [
+        {
+          "name": "University of Michigan"
+        }
+      ]
+    },
+    "Gates, Deanna": {
+      "orcid": "0000-0002-6086-0913",
+      "affiliations": [
+        {
+          "name": "University of Michigan"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.23377398",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001592",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001592",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "miRPNI: A dataset of intramuscular electromyography from Regenerative Peripheral Nerve Interfaces and residual muscles",
+  "license": "CC-BY-NC-SA-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "513 MB (43 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "This derivative dataset provides intramuscular electromyography (EMG) recordings from four human participants with Regenerative Peripheral Nerve Interfaces and residual muscles, totaling 42 sessions and about 4.9 hours. Participants mirrored visually displayed finger, wrist, and functional hand movements with their phantom limb. The upstream 1 kHz downsampled CSV exports were converted to 24-bit BDF with movement cue events preserved.",
+  "methods_description": "Signals were originally acquired at 30 kHz and downsampled to 1 kHz with MATLAB resample. Unfiltered CSV exports (8, 8, 12 and 12 channels per participant) were converted to 24-bit BDF in microvolts without filtering, normalization or further resampling. Events retain the MovementCue boundaries and trial numbers from the source CSV.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "intramuscular EMG"
+    },
+    {
+      "term": "regenerative peripheral nerve interface"
+    },
+    {
+      "term": "Phantom Limb",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010591"
+    },
+    {
+      "term": "Amputation, Surgical",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000671"
+    },
+    {
+      "term": "hand movement"
+    }
+  ],
+  "source_hash": "955176d2b41057dc0233f4b591255fcf31975b0a8905c2ff9d5f98aebd112334"
+}
