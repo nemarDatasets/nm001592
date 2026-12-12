@@ -1,0 +1,35 @@
+{
+  "Name": "miRPNI: A dataset of intramuscular electromyography from Regenerative Peripheral Nerve Interfaces and residual muscles",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-NC-SA-4.0",
+  "Authors": [
+    "Nwokeabia, Chinwendu",
+    "Lee, Olivia",
+    "Wallace, Dylan",
+    "Vaskov, Alex",
+    "Vu, Philip",
+    "Davis, Alicia",
+    "Kelly, Brian",
+    "Cederna, Paul",
+    "Chestek, Cynthia",
+    "Gates, Deanna"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.23377398",
+      "URL": "https://doi.org/10.5281/zenodo.23377398",
+      "Version": "8.0"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "NEMAR miRPNI CSV conversion",
+      "Version": "1.0.0",
+      "Description": "Convert upstream 1 kHz downsampled CSV trial sequences to BDF and preserve source movement cues."
+    }
+  ],
+  "EthicsApprovals": [
+    "Approval of all ethical and experimental procedures and protocols was granted by the University of Michigan's Medical School IRB (IRB-MED) under Application No. HUM00124839, and performed in line with the Declaration of Helsinki."
+  ]
+}

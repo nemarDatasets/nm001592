@@ -1,0 +1,7 @@
+* annex.largefiles=(largerthan=1mb)
+*.html annex.largefiles=nothing
+*.json annex.largefiles=nothing
+*.tsv annex.largefiles=nothing
+README* annex.largefiles=nothing
+CHANGES annex.largefiles=nothing
+LICENSE annex.largefiles=nothing

@@ -1,0 +1,17 @@
+{
+  "onset": {
+    "Description": "Seconds from start of the concatenated session signal.",
+    "Format": "number"
+  },
+  "duration": {
+    "Description": "Duration in seconds.",
+    "Format": "number"
+  },
+  "trial_type": {
+    "Description": "Rest or movement cue read directly from the CSV MovementCue column; specific gestures are not assigned."
+  },
+  "source_trial": {
+    "Description": "TrialID within the upstream session; retained to identify trial boundaries.",
+    "Format": "number"
+  }
+}

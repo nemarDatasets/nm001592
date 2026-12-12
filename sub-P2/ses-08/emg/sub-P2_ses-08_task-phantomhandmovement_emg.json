@@ -1,0 +1,20 @@
+{
+  "TaskName": "phantomhandmovement",
+  "TaskDescription": "Mirroring visually cued phantom hand movements; trial segments concatenated in upstream CSV order.",
+  "SamplingFrequency": 1000,
+  "EMGChannelCount": 8,
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Implanted bipolar electrodes in residual forearm muscles and regenerative peripheral nerve interfaces.",
+  "EMGReference": "bipolar",
+  "Manufacturer": "Blackrock Microsystems",
+  "ManufacturersModelName": "Cerebus",
+  "PowerLineFrequency": "n/a",
+  "SoftwareFilters": {
+    "Resampling": {
+      "Description": "Upstream MATLAB resample from 30000 Hz to 1000 Hz"
+    }
+  },
+  "RecordingDuration": 200.0,
+  "RecordingType": "discontinuous",
+  "AcquisitionSamplingFrequency": 30000
+}
