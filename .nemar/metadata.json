@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "miRPNI: A dataset of intramuscular electromyography from Regenerative Peripheral Nerve Interfaces and residual muscles",
+  "description": "This dataset provides intramuscular electromyography (EMG) recordings from four human participants with Regenerative Peripheral Nerve Interfaces (RPNIs) and residual muscles. Participants mirrored visually displayed finger, wrist, and functional hand movements with their phantom limb across 42 sessions. The derivative contains unfiltered EMG downsampled from 30 kHz to 1 kHz, converted to 24-bit BDF with events marking movement cues, totaling about 4.9 hours of data.",
+  "methods_description": "Intramuscular EMG was acquired at 30 kHz with 8 channels (participants P1, P2) or 12 channels (P3, P4) and downsampled to 1000 Hz using MATLAB resample. Participants mirrored visually displayed hand movements with the phantom limb. The upstream CSV trial sequences were converted to BDF, preserving movement cue events and amplitude values in microvolts.",
+  "license": "CC-BY-NC-SA-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Nwokeabia, Chinwendu": {
       "orcid": "0000-0001-5899-4878",
@@ -62,42 +67,6 @@
       ]
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.23377398",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001592",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001592",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "miRPNI: A dataset of intramuscular electromyography from Regenerative Peripheral Nerve Interfaces and residual muscles",
-  "license": "CC-BY-NC-SA-4.0",
-  "dataset_type": "derivative",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "emg"
-  ],
-  "resource_type_specific": "EMG Dataset",
-  "sizes": [
-    "513 MB (43 files)"
-  ],
-  "formats": [
-    ".bdf",
-    ".json",
-    ".md",
-    ".tsv"
-  ],
-  "description": "This derivative dataset provides intramuscular electromyography (EMG) recordings from four human participants with Regenerative Peripheral Nerve Interfaces and residual muscles, totaling 42 sessions and about 4.9 hours. Participants mirrored visually displayed finger, wrist, and functional hand movements with their phantom limb. The upstream 1 kHz downsampled CSV exports were converted to 24-bit BDF with movement cue events preserved.",
-  "methods_description": "Signals were originally acquired at 30 kHz and downsampled to 1 kHz with MATLAB resample. Unfiltered CSV exports (8, 8, 12 and 12 channels per participant) were converted to 24-bit BDF in microvolts without filtering, normalization or further resampling. Events retain the MovementCue boundaries and trial numbers from the source CSV.",
   "keywords": [
     {
       "term": "Electromyography",
@@ -122,8 +91,39 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D000671"
     },
     {
-      "term": "hand movement"
+      "term": "prosthesis control"
     }
   ],
-  "source_hash": "955176d2b41057dc0233f4b591255fcf31975b0a8905c2ff9d5f98aebd112334"
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.23377398",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001592",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001592",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "sizes": [
+    "513 MB (43 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "source_hash": "565c85f9a10e53e831232a5d23b85f71fe6fdeb8635285b3364e49a02c0c1188"
 }
