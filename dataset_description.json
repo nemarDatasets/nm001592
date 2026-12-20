@@ -3,6 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-NC-SA-4.0",
+  "Version": "1.0.1",
   "Authors": [
     "Nwokeabia, Chinwendu",
     "Lee, Olivia",

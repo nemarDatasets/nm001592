@@ -1,6 +1,6 @@
-# miRPNI intramuscular EMG derivative
+# miRPNI: A dataset of intramuscular electromyography from Regenerative Peripheral Nerve Interfaces and residual muscles
 
-This derivative contains the upstream downsampled intramuscular EMG CSV exports from four human participants, with 42 session recordings and 4.924712500 header-measured hours. It is a private-only CC-BY-NC-SA-4.0 deposit.
+This derivative contains the upstream downsampled intramuscular EMG CSV exports from four human participants. Structural counts: 4 subjects (sub-P1 to sub-P4), 42 sessions, 42 BDF recordings, sampling rate 1000 Hz, and 4.9247 hours of stored samples. Channel counts per recording: 8 channels for sub-P1 and sub-P2, and 12 channels for sub-P3 and sub-P4.
 
 Source: miRPNI: A dataset of intramuscular electromyography from Regenerative Peripheral Nerve Interfaces and residual muscles
 Pinned release: https://doi.org/10.5281/zenodo.23377398 (version 8.0).
@@ -14,6 +14,18 @@ Signal units are microvolts, following the commented amplitude-axis label in the
 Ethics statement quoted from this release's README:
 Approval of all ethical and experimental procedures and protocols was granted by the University of Michigan's Medical School IRB (IRB-MED) under Application No. HUM00124839, and performed in line with the Declaration of Helsinki.
 
-Licence: CC BY-NC-SA 4.0, https://creativecommons.org/licenses/by-nc-sa/4.0/ . No publication request is made.
+Licence: CC BY-NC-SA 4.0, https://creativecommons.org/licenses/by-nc-sa/4.0/ .
 
 NeuralReport QC loaded all 42 recordings successfully. Its JSON summary and README are included under derivatives/neuralreport. The generated large HTML report is omitted because the upload tool rejects it under the required regular-Git HTML storage policy.
+
+## Directory layout
+
+- `dataset_description.json`: BIDS dataset metadata (Name, Version 1.0.1, License, SourceDatasets, GeneratedBy, EthicsApprovals).
+- `README`: this file.
+- `CHANGES`: version history.
+- `LICENSE`: CC-BY-NC-SA-4.0 license text.
+- `participants.tsv`: `participant_id` column listing sub-P1 to sub-P4.
+- `task-phantomhandmovement_events.json`: sidecar describing the `events.tsv` columns.
+- `derivatives/neuralreport/`: NeuralReport QC `README.md`, `dataset_description.json` and `summary.json`.
+- `sub-P1/`, `sub-P2/` (12 sessions each) and `sub-P3/`, `sub-P4/` (9 sessions each): `ses-NN/emg/` folders. Each recording has `*_emg.bdf`, `*_emg.json`, `*_channels.tsv` and `*_events.tsv`.
+- `.bidsignore`, `.gitattributes`, `.gitignore` and `.nemar/` (`.nemar/metadata.json`): repository and NEMAR tooling files.

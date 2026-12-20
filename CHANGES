@@ -1,2 +1,5 @@
-1.0.0 2026-12-12
-- Initial derivative conversion of the 42 downsampled EMG session exports from Zenodo 23377398, version 8.0.
+1.0.1	2026-12-20
+	- Set dataset_description.json Version to 1.0.1, replace LICENSE with official NEMAR CC-BY-NC-SA-4.0 text, align README H1 and directory layout with on-disk files, and remove private-only boilerplate.
+
+1.0.0	2026-12-12
+	- Initial derivative conversion of the 42 downsampled EMG session exports from Zenodo 23377398, version 8.0.
