@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "miRPNI: A dataset of intramuscular electromyography from Regenerative Peripheral Nerve Interfaces and residual muscles",
-  "description": "This dataset provides intramuscular electromyography (EMG) recordings from four human participants with Regenerative Peripheral Nerve Interfaces (RPNIs) and residual muscles. Participants mirrored visually displayed finger, wrist, and functional hand movements with their phantom limb across 42 sessions. The derivative contains unfiltered EMG downsampled from 30 kHz to 1 kHz, converted to 24-bit BDF with events marking movement cues, totaling about 4.9 hours of data.",
-  "methods_description": "Intramuscular EMG was acquired at 30 kHz with 8 channels (participants P1, P2) or 12 channels (P3, P4) and downsampled to 1000 Hz using MATLAB resample. Participants mirrored visually displayed hand movements with the phantom limb. The upstream CSV trial sequences were converted to BDF, preserving movement cue events and amplitude values in microvolts.",
+  "description": "This dataset provides intramuscular electromyography (EMG) recordings from four human participants with Regenerative Peripheral Nerve Interfaces (RPNIs) and residual muscles, collected while they mirrored visually displayed hand, wrist, and finger movements with the phantom limb. It comprises 42 sessions (about 4.9 hours) of 1 kHz EMG, converted to 24-bit BDF from the upstream downsampled CSV exports, with 8 or 12 channels per participant. Movement cue events and source trial numbers are preserved.",
+  "methods_description": "Intramuscular EMG was acquired at 30 kHz and downsampled to 1 kHz with MATLAB resample. The unfiltered CSV exports were converted to 24-bit BDF with signals in microvolts and no further filtering or resampling. Events retain the source MovementCue boundaries and trial numbers. Participants mirrored displayed finger, wrist, and functional hand movements with the phantom limb.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -123,7 +123,8 @@
     ".bdf",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "565c85f9a10e53e831232a5d23b85f71fe6fdeb8635285b3364e49a02c0c1188"
+  "source_hash": "fed3d50afa483d079841a8008034ecc466a0ef35b2f010b5fbd1ae2bc2247e92"
 }
